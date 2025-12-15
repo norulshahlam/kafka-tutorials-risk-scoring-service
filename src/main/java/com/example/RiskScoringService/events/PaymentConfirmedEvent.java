@@ -1,4 +1,4 @@
-package events;
+package com.example.RiskScoringService.events;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
@@ -11,7 +11,7 @@ import java.math.BigDecimal;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class PaymentRequestEvent {
+public class PaymentConfirmedEvent {
     private Integer id;
     private String accountNumber;
     private BigDecimal amount;
