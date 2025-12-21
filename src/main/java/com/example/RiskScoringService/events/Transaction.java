@@ -4,7 +4,7 @@ import lombok.Builder;
 
 @Builder
 public record Transaction(
-        Integer transactionId,
+        String transactionId,
         String userId,
         double amount,
         String timestamp
